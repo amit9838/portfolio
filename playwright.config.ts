@@ -11,7 +11,7 @@ export default defineConfig({
   retries: process.env.CI ? 1 : 0,
   reporter: process.env.CI ? 'github' : 'list',
   use: {
-    baseURL: `http://localhost:${PORT}/portfolio/`,
+    baseURL: `http://localhost:${PORT}/`,
     trace: 'retain-on-failure',
   },
   projects: [
@@ -20,7 +20,7 @@ export default defineConfig({
   ],
   webServer: {
     command: `node scripts/serve-dist.mjs ${PORT}`,
-    url: `http://localhost:${PORT}/portfolio/`,
+    url: `http://localhost:${PORT}/`,
     reuseExistingServer: false,
   },
 });

@@ -1,22 +1,17 @@
 // Checks every link in the built site (dist/), internal and external.
-// The site is served under /portfolio, so dist/ is exposed at that path for the check.
 import { check } from 'linkinator';
-import { mkdir, rm, symlink } from 'node:fs/promises';
 import path from 'node:path';
 
-const root = path.resolve('.linkcheck');
-await rm(root, { recursive: true, force: true });
-await mkdir(root);
-await symlink(path.resolve('dist'), path.join(root, 'portfolio'), 'dir');
+const root = path.resolve('dist');
 
 // Sites that block automated requests (they work in a browser).
 const blocksBots = ['linkedin.com', 'x.com', 'dribbble.com'];
 // Absolute URLs of this site itself (canonical, og:image): checked locally instead,
 // since they only exist on the live site after deploy.
-const SELF = 'https://amit9838.github.io/portfolio/';
+const SELF = 'https://amit.aquilox.com/';
 
 const result = await check({
-  path: 'portfolio/',
+  path: '/',
   serverRoot: root,
   recurse: true,
   timeout: 15000,
@@ -27,8 +22,6 @@ const result = await check({
     link.startsWith(SELF) ||
     blocksBots.some((d) => new URL(link, 'http://x').hostname.endsWith(d)),
 });
-
-await rm(root, { recursive: true, force: true });
 
 const broken = result.links.filter((l) => l.state === 'BROKEN');
 const ok = result.links.filter((l) => l.state === 'OK').length;

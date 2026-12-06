@@ -1,4 +1,4 @@
-// Serves dist/ under /portfolio exactly like GitHub Pages: directory index.html,
+// Serves dist/ at the site root exactly like GitHub Pages: directory index.html,
 // and dist/404.html with status 404 for unknown paths. Stays in the foreground
 // (unlike `astro preview`), so Playwright can start and stop it.
 // Usage: node scripts/serve-dist.mjs [port]
@@ -8,7 +8,7 @@ import { createServer } from 'node:http';
 import path from 'node:path';
 
 const PORT = Number(process.argv[2] ?? 4399);
-const BASE = '/portfolio';
+const BASE = '';
 const ROOT = path.resolve('dist');
 const TYPES = {
   '.html': 'text/html; charset=utf-8',

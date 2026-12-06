@@ -5,8 +5,7 @@ import sitemap from '@astrojs/sitemap';
 import icon from 'astro-icon';
 
 export default defineConfig({
-  site: 'https://amit9838.github.io',
-  base: '/portfolio',
+  site: 'https://amit.aquilox.com',
   integrations: [icon(), sitemap()],
   vite: {
     plugins: [tailwindcss()],

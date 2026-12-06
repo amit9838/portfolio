@@ -13,7 +13,7 @@ const og = {
   tagline:
     'Software engineer with 3+ years of experience building scalable backend systems. I work on microservices and cloud infrastructure designed to handle growing traffic, and build AI-based automation.',
   facts: ['50K+ daily logins', '500+ videos a day', '128K+ Flathub downloads'],
-  url: 'amit9838.github.io/portfolio',
+  url: 'amit.aquilox.com',
 };
 
 const font = async (pkg, file) =>
