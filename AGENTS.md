@@ -4,14 +4,14 @@ Guidance for AI coding agents working in this repository. Humans: see `README.md
 
 ## Project
 
-Personal portfolio for Amit Chaudhary. Static site, Astro 7 + Tailwind CSS v4, deployed to GitHub Pages at `https://amit9838.github.io/portfolio/` (served under the **`/portfolio` base path**). Pages: Home, Resume, Projects, Contact, 404. Light and dark themes. Almost no client-side JavaScript.
+Personal portfolio for Amit Chaudhary. Static site, Astro 7 + Tailwind CSS v4, deployed to GitHub Pages at `https://amit.aquilox.com/` (custom domain via `public/CNAME`, served from the root, no base path). Pages: Home, Resume, Projects, Contact, 404. Light and dark themes. Almost no client-side JavaScript.
 
 ## Commands
 
 | Task                                 | Command                                            |
 | ------------------------------------ | -------------------------------------------------- |
 | Install                              | `npm install` (Node ≥ 22.23)                       |
-| Dev server                           | `npm run dev` → `http://localhost:4321/portfolio/` |
+| Dev server                           | `npm run dev` → `http://localhost:4321/` |
 | Type-check                           | `npm run check`                                    |
 | Lint                                 | `npm run lint` (design tokens + WCAG contrast)     |
 | Build                                | `npm run build` (runs `astro check` first)         |
@@ -67,7 +67,7 @@ tests/site.spec.ts  Playwright end-to-end tests
 - Reuse before adding. Make a component the second time markup repeats; avoid one-off wrappers.
 - Components receive data through props. Only pages and `BaseLayout` read content.
 - Variants use `tailwind-variants` (`tv()`), with a string-union prop (`variant`, `size`, `shape`), not boolean flags.
-- **All links go through `Link.astro`.** It adds the `/portfolio` base path to internal links, and makes `http(s)` links open in a new tab with `rel="noopener noreferrer"` plus a screen-reader note. For a raw path, use `url()` from `src/lib/url.ts`; never hard-code `/portfolio/...`.
+- **All links go through `Link.astro`.** It applies the site base path (currently none) to internal links, and makes `http(s)` links open in a new tab with `rel="noopener noreferrer"` plus a screen-reader note. For a raw path, use `url()` from `src/lib/url.ts`; never hard-code a base path.
 - Buttons go through `Button.astro` (`variant`: `primary` / `outline`; `shape`: `default` / `pill` / `circle`). A `circle` button is icon-only and needs `label`.
 - Icons come from `astro-icon`: `lucide:*` for UI, `simple-icons:*` for brands. No hand-written SVG paths in components. To recolour a fill, render with `is:inline` and target `[&_path]`.
 - Navigation is defined once in `src/lib/site.ts` (header nav and "Keep exploring" suggestions).

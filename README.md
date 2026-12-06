@@ -1,6 +1,6 @@
 # Amit Chaudhary — Portfolio
 
-Personal site: **https://amit9838.github.io/portfolio/**
+Personal site: **https://amit.aquilox.com/**
 
 A static site built with [Astro](https://astro.build) and [Tailwind CSS](https://tailwindcss.com), deployed to GitHub Pages. It has a light and a dark theme and ships almost no JavaScript.
 
@@ -12,7 +12,7 @@ Requires Node.js 22.23 or later.
 
 ```sh
 npm install
-npm run dev        # http://localhost:4321/portfolio/
+npm run dev        # http://localhost:4321/
 ```
 
 ## Editing content
@@ -58,7 +58,7 @@ Colours are design tokens in `src/styles/global.css`; components use token class
 | `npm test`       | No phone numbers or PDFs in the build, Playwright end-to-end tests (desktop and mobile, both themes), and a check of every link |
 | `npm run verify` | All of the above                                                                                                                |
 
-`npm run preview` serves the build at `http://localhost:4321/portfolio/`, the same way GitHub Pages does.
+`npm run preview` serves the build at `http://localhost:4321/`, the same way GitHub Pages does.
 
 ## Deployment
 
