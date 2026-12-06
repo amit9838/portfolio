@@ -34,7 +34,7 @@ mousam:
     - { label: GitHub, url: 'https://github.com/amit9838/mousam' }
     - { label: Flathub, url: 'https://flathub.org/apps/io.github.amit9838.mousam' }
     - { label: Snap Store, url: 'https://snapcraft.io/mousam' }
-    - { label: Website, url: 'https://amit9838.github.io/mousam/' }
+    - { label: Website, url: 'https://mousam.aquilox.com/' }
 brewlens:
   name: BrewLens
   tier: compact
@@ -45,7 +45,7 @@ brewlens:
   stars: 41
   links:
     - { label: GitHub, url: 'https://github.com/amit9838/brewlens' }
-    - { label: Website, url: 'https://amit9838.github.io/brewlens/' }
+    - { label: Website, url: 'https://brewlens.aquilox.com/' }
 focal:
   name: Focal
   tier: compact
@@ -83,6 +83,7 @@ splitwise-go:
   stars: 0
   links:
     - { label: GitHub, url: 'https://github.com/amit9838/splitwise-backend-go' }
+    - { label: Website, url: 'https://splitly.aquilox.com/' }
 ascent:
   name: Ascent
   tier: compact
@@ -93,4 +94,4 @@ ascent:
   stars: 1
   links:
     - { label: GitHub, url: 'https://github.com/amit9838/ascent' }
-    - { label: Website, url: 'https://amit9838.github.io/ascent/' }
+    - { label: Website, url: 'https://ascent.aquilox.com/' }
